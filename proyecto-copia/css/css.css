@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+
+h1 {color: blue;
+font-size: 20px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+text-align: center;
+}
+ body {
+    background-color: #FFF5E1; 
+    
+  }
+    
+ 
+  .titulo-pan {
+    color: brown;    
+  }
+
+  .titulo-precio {
+    color: darkgreen;   
+  }
+
+  .titulo-contacto {
+    color: royalblue;   
+
+  }
+
+  h3 {
+    color: coral;
+    padding: 20px;}

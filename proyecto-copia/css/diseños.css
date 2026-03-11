@@ -1,0 +1,122 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+
+
+.banner{background-color: darksalmon;
+text-align: center;
+	background: #f79256;
+	box-shadow:10px 20px 10px rgba(0,0,0,.5);}
+
+h1 {
+            color: #704214; 
+            font-size: 45px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px #f3e5ab;}
+     body {
+            background-color: #fdfaf5; 
+            font-family: 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive;
+            color: #4a3427; 
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        } 
+       
+ h2 {
+            color: #8b5a2b;
+            font-size: 30px;
+            border-bottom: 2px dashed #d2b48c; 
+            display: inline-block;
+            padding-bottom: 5px;
+ }
+  nav a {
+            text-decoration: none;
+            color: #8b5a2b;
+            font-weight: bold;
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+         nav a:hover {
+            color: #d2691e;
+        }
+
+        img {
+            border: 5px solid #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-radius: 30px; 
+            margin-top: 15px;
+        }
+
+        table {
+            background-color: #ffffff;
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px auto;
+            border-radius: 15px;
+            overflow: hidden; 
+            border: 2px solid #d2b48c;
+        }
+
+        th {
+            background-color: #d2b48c;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+        #productos {
+            background-color: #fff4e6; 
+            padding: 30px;
+            border-radius: 25px;
+            border: 2px solid #f3e5ab;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        
+        form {
+            max-width: 400px;
+            margin: 0 auto; 
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        input[type="text"], input[type="email"], textarea {
+            width: 90%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-family: inherit;
+        }
+
+        input[type="submit"] {
+            background-color: #8b5a2b;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #4a3427;
+            transform: scale(1.05); }
+        hr {
+            border: 0;
+            height: 1px;
+            background: #e0e0e0;
+            margin: 40px 0;
+        }

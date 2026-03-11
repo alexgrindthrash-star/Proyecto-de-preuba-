@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+}  
+@font-face {
+    font-family: "airstrikelaser" ;
+    src: url("../fuentes/airstrikelaser.ttf");
+}
+
+@font-face {
+    font-family: "GameOfSquids" ;
+    src: url("../fuentes/GameOfSquids.ttf");
+}
+.banner {
+    height: 600px;
+    background-image: url(../img/banner1.png);
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+.imagen1 {
+   display: block;
+    padding-bottom: 50px;
+    right: 1000;
+}
+
+.titulo1 {
+    font-family: "airstrikelaser";
+    color: darkred;
+    font-size: 50px;
+  
+}
+
+.texto1{
+    font-family: "airstrikelaser" ;
+    color:maroon;
+    font-size: 30px;
+}
+
+

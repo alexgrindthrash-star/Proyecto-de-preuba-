@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bostra/css/bootstrap.min.css">
+    <style>
+        .card { transition: transform .3s; }
+        .card:hover { transform: scale(1.05); } /* Animación extra al pasar el mouse */
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Mi Sitio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="miCarrusel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://picsum.photos/id/10/1200/400" class="d-block w-100" alt="Slide 1">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Primera Imagen</h5>
+                    <p>Explora paisajes increíbles.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://picsum.photos/id/20/1200/400" class="d-block w-100" alt="Slide 2">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Segunda Imagen</h5>
+                    <p>Diseños modernos y minimalistas.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-4 animate__animated animate__fadeInLeft">
+                <div class="card shadow">
+                    <img src="https://picsum.photos/id/101/300/200" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card Animada 1</h5>
+                        <p class="card-text">Esta tarjeta entra desde la izquierda gracias a Animate.css.</p>
+                        <a href="#" class="btn btn-primary">Ver más</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 animate__animated animate__fadeInUp">
+                <div class="card shadow">
+                    <img src="https://picsum.photos/id/102/300/200" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card Animada 2</h5>
+                        <p class="card-text">Esta sube suavemente al cargar la página.</p>
+                        <a href="#" class="btn btn-primary">Ver más</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 animate__animated animate__fadeInRight">
+                <div class="card shadow">
+                    <img src="https://picsum.photos/id/103/300/200" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card Animada 3</h5>
+                        <p class="card-text">Entrada desde la derecha para cerrar el diseño.</p>
+                        <a href="#" class="btn btn-primary">Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+ <script src="css/bostra/js/bootstrap.bundle.min.js"> </script>
+</body>
+</html>
